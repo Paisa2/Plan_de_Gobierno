@@ -1,0 +1,10 @@
+@extends('layouts.app')
+@section('content')
+@include('section.inicio')
+@include('section.propaganda')
+@include('section.unidos')
+@include('section.plan_gobierno')
+@include('section.propuestas')
+@include('section.obras')
+@include('section.ubicaciones')
+@endsection
